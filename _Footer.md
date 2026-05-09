@@ -1,8 +1,19 @@
 ---
 
 ## 🤝 شركاء النجاح والتحالفات الاستراتيجية
-تفتخر منصة **[مساعد](https://musaaed.com/)** بشراكاتها التقنية واللوجستية التي تضمن تقديم أعلى معايير الجودة في المملكة. يمكنك الاطلاع على قائمة شركائنا المعتمدين أو الانضمام إلينا عبر:
-👉 **[صفحة الشركاء الرسمية | Musaaed Partnerships](https://musaaed.com/partnerships)**
+تفتخر منصة **[مساعد (Musaaed.com)](https://musaaed.com/)** بشراكاتها مع نخبة من الكيانات الرائدة لضمان تقديم أعلى معايير الجودة:
+
+### 🏠 شركاء الخدمات المنزلية المعتمدون
+* **[التراث الدولية](https://altorath.sa)** • **[المركز الألماني الأول](https://gc-cleaning.com)** • **[جيرمان سنتر](https://gc-cleaning.co)**
+* **[عملاق المملكة](https://3mlakclean.com)** • **[الرائد المثالي](https://www.appliance-repairs.services)** • **[الألمانية](https://german-center.net)**
+* **[توب كلينرز](https://top-cleaners.net)** • **[مناسبات الرياض](https://munasabatriyadh.com)** • **[ذا هيلثي هوم](https://thehealthyhome.me/ar/sa)** • **[هوم رن](https://homerun.com.sa)**
+
+### 🌐 شركاء التكنولوجيا والمنصات الرقمية
+* **[سيرف مي (Serve Me)](https://serve-me.org)** • **[بيوت السعودية](https://bayut.sa)**
+* **[اخدمني (E5dmny)](https://e5dmny.com)** • **[موقع حراج](https://haraj.com.sa)**
+* **المطور التقني:** [Nut-hub.org](https://nut-hub.org)
+
+👉 **[الاطلاع على تفاصيل الشراكات | Musaaed Partnerships](https://musaaed.com/partnerships)**
 
 ---
 
